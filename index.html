@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SortPlay Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>SortPlay</h1>
+  <p>Sorting Algorithm Visualizer</p>
+</header>
+
+<div class="container">
+
+  <div class="sidebar">
+    <button onclick="setAlgo('bubble')">Bubble Sort</button>
+    <button onclick="setAlgo('selection')">Selection Sort</button>
+    <button onclick="setAlgo('insertion')">Insertion Sort</button>
+    <button onclick="setAlgo('merge')">Merge Sort</button>
+    <button onclick="setAlgo('quick')">Quick Sort</button>
+  </div>
+
+  <div class="visual-area" id="bars"></div>
+
+  <div class="info">
+    <h3>Step Info</h3>
+    <p id="stepText">-</p>
+  </div>
+
+</div>
+
+<div class="controls">
+  <button onclick="start()">Start</button>
+  <button onclick="pause()">Pause</button>
+  <button onclick="reset()">Reset</button>
+  <button onclick="prevStep()">Prev</button>
+  <button onclick="nextStep()">Next</button>
+
+  <input type="range" min="50" max="800" value="300" id="speed">
+  <input type="text" id="inputArray" placeholder="e.g. 5,3,8,1">
+  <button onclick="applyArray()">Set</button>
+  <button onclick="randomArray()">Random</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
